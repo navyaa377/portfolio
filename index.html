@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Navya Maheshwari | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="nav">
+    <a href="#home" class="logo">navya.</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="blob b1"></div>
+      <div class="blob b2"></div>
+      <div class="blob b3"></div>
+      <div class="hero-inner">
+        <p class="hello">Hi, I'm</p>
+        <h1 class="hero-name" aria-label="Navya Maheshwari"></h1>
+        <p class="role">I'm a <span id="typed"></span><span class="caret"></span></p>
+        <p class="hero-sub">Second-year B.Tech student in CSE (AI &amp; ML) who turns data and ideas into small, working projects.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn primary">See my projects</a>
+          <a href="https://github.com/navyaa377" target="_blank" rel="noopener" class="btn ghost">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2>About me</h2>
+      <div class="about-grid reveal">
+        <p class="about-text">
+          I'm a motivated computer science student at Ajeenkya DY Patil University (2025–29), specialising in AI and Machine Learning.
+          I enjoy building things that make data easier to understand, from exploratory analysis to a document Q&amp;A assistant.
+          I've taken part in college-level and national-level hackathons, and I like working in teams, presenting and debating.
+        </p>
+        <div class="stats">
+          <div class="stat s-lav"><b data-count="8">0</b><span>public repositories</span></div>
+          <div class="stat s-mint"><b data-count="5">0</b><span>certifications</span></div>
+          <div class="stat s-peach"><b data-count="2">0</b><span>hackathon levels</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skill-groups reveal" id="skillGroups"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <p class="section-sub">Pick a language to filter. Each card opens the repository on GitHub.</p>
+      <div class="filters" id="filters"></div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section id="journey" class="section">
+      <h2>Education &amp; certifications</h2>
+      <div class="journey-grid">
+        <ol class="timeline reveal">
+          <li><b>B.Tech, CSE (AI &amp; ML)</b><span>Ajeenkya DY Patil University, 2025–29</span></li>
+          <li><b>Senior Secondary (12th)</b><span>Greenvalley Sr. Sec. School, Bhilwara, 2025</span></li>
+          <li><b>Secondary (10th)</b><span>Greenvalley Sr. Sec. School, Bhilwara, 2023</span></li>
+        </ol>
+        <ul class="certs reveal">
+          <li>Introduction to Cybersecurity <span>Cisco Networking Academy</span></li>
+          <li>Introduction to Data Science <span>Cisco Networking Academy</span></li>
+          <li>Data Analytics Job Simulation <span>Deloitte</span></li>
+          <li>Six Sigma Yellow Belt <span>Six Sigma Study</span></li>
+          <li>Scrum Fundamentals <span>Scrum Study</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <h2>Let's talk</h2>
+      <p class="section-sub">Open to internships, projects and collaborations.</p>
+      <div class="contact-links reveal">
+        <a href="mailto:navyam0314@gmail.com" class="btn primary">navyam0314@gmail.com</a>
+        <a href="https://www.linkedin.com/in/navyamaheshwari377/" target="_blank" rel="noopener" class="btn ghost">LinkedIn</a>
+        <a href="https://github.com/navyaa377" target="_blank" rel="noopener" class="btn ghost">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>Designed and built by Navya Maheshwari</footer>
+  <script src="script.js"></script>
+</body>
+</html>
